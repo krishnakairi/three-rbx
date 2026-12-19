@@ -1,0 +1,9 @@
+/include/
+/node_modules/
+/out/
+/out-js/
+/examples/*/dist/
+/examples/*/include/
+/examples/*/node_modules/
+/examples/*/out/
+/*.tgz

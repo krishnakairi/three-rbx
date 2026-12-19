@@ -1,0 +1,53 @@
+{
+  "name": "@rbxts/three-rbx",
+  "version": "0.1.0",
+  "description": "Three.js and physics entry points for web and Roblox games, with game bundling helpers",
+  "main": "out/init.luau",
+  "types": "out/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./out/index.d.ts",
+      "default": "./out/init.luau"
+    },
+    "./web": {
+      "types": "./out-js/web.d.mts",
+      "import": "./out-js/web.mjs"
+    },
+    "./build": {
+      "types": "./out-js/build.d.mts",
+      "import": "./out-js/build.mjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "web": ["out-js/web.d.mts"],
+      "build": ["out-js/build.d.mts"]
+    }
+  },
+  "files": ["out", "!out/example", "out-js", "AGENTS.md"],
+  "scripts": {
+    "build": "rbxtsc --project roblox-ts.json --type package && tsc -p tsconfig.js.json",
+    "watch": "rbxtsc --project roblox-ts.json --type package --watch",
+    "lint": "eslint . --max-warnings 0",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@rbxts/services": "^1.6.0",
+    "@types/three": "^0.170.0",
+    "cannon-es": "^0.20.0",
+    "three": "^0.170.0",
+    "vite": "^6.4.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/types": "1.0.966",
+    "@types/node": "^22.0.0",
+    "eslint": "^10.0.0",
+    "roblox-ts": "3.0.0",
+    "typescript": "5.5.3",
+    "typescript-eslint": "^8.46.0",
+    "vitest": "^2.1.9"
+  }
+}
