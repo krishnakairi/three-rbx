@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ping Pong — Three.js Browser Test</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: #020617;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      #hud {
+        position: fixed;
+        top: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        pointer-events: none;
+        user-select: none;
+      }
+      #score {
+        background: rgba(15, 23, 42, 0.8);
+        color: #f8fafc;
+        padding: 12px 28px;
+        border-radius: 10px;
+        font-size: 24px;
+        font-weight: 700;
+        border: 1px solid rgba(148, 163, 184, 0.25);
+      }
+      #hint {
+        margin-top: 8px;
+        color: #94a3b8;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="hud">
+      <div id="score">YOU  0  :  0  AI</div>
+      <div id="hint">W / S or Up / Down to move • R to reset • Running on Three.js</div>
+    </div>
+    <script type="module" src="/web/main.web.ts"></script>
+  </body>
+</html>

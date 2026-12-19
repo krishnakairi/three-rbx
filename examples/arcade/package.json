@@ -1,0 +1,27 @@
+{
+  "name": "three-rbx-arcade",
+  "private": true,
+  "version": "1.0.0",
+  "description": "2D Spritesheet & 3D Model games with three-rbx, Three.js web runner, and Vitest unit tests",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:web": "vite",
+    "build:web": "tsc -p tsconfig.web.json --noEmit && vite build",
+    "build:rbx": "rbxtsc -p roblox-ts.json --type game",
+    "watch:rbx": "rbxtsc -p roblox-ts.json --type game -w"
+  },
+  "dependencies": {
+    "@rbxts/services": "^1.6.0",
+    "@rbxts/three-rbx": "file:../..",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/types": "1.0.966",
+    "roblox-ts": "3.0.0",
+    "typescript": "5.5.3",
+    "vite": "^6.4.6",
+    "vitest": "^2.1.9"
+  }
+}

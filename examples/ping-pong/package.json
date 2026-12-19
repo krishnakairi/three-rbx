@@ -1,0 +1,23 @@
+{
+  "name": "three-rbx-ping-pong",
+  "private": true,
+  "version": "0.1.0",
+  "description": "3D Ping Pong game swappable between three-rbx (Roblox) and Three.js (Browser)",
+  "scripts": {
+    "build:rbx": "rbxtsc -p roblox-ts.json --type game",
+    "watch:rbx": "rbxtsc -p roblox-ts.json --type game -w",
+    "test:web": "vite",
+    "build:web": "tsc -p tsconfig.web.json --noEmit && vite build"
+  },
+  "dependencies": {
+    "@rbxts/services": "^1.6.0",
+    "@rbxts/three-rbx": "file:../.."
+  },
+  "devDependencies": {
+    "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/types": "1.0.966",
+    "roblox-ts": "3.0.0",
+    "typescript": "5.5.3",
+    "vite": "^6.4.6"
+  }
+}

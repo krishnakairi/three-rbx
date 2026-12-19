@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>three-rbx Arcade — Three.js Web Runner</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: #040714;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      #topbar {
+        position: fixed;
+        top: 14px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: rgba(15, 23, 42, 0.88);
+        border: 1px solid rgba(56, 189, 248, 0.35);
+        border-radius: 12px;
+        padding: 10px 16px;
+        z-index: 20;
+        color: #f8fafc;
+      }
+      button {
+        background: #1e293b;
+        color: #cbd5e1;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 6px 12px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button.active {
+        background: #0284c7;
+        color: #ffffff;
+        border-color: #38bdf8;
+      }
+      #status {
+        font-weight: 700;
+        font-size: 15px;
+        margin-left: 8px;
+        white-space: nowrap;
+      }
+      #hint {
+        position: fixed;
+        bottom: 14px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: #94a3b8;
+        font-size: 13px;
+        background: rgba(15, 23, 42, 0.75);
+        padding: 6px 14px;
+        border-radius: 8px;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="topbar">
+      <button id="btn-2d" class="active">2D Spritesheet</button>
+      <button id="btn-3d">3D Model + Physics</button>
+      <span id="status">Loading...</span>
+    </div>
+    <div id="hint">Loading controls...</div>
+    <script type="module" src="/web/main.web.ts"></script>
+  </body>
+</html>
